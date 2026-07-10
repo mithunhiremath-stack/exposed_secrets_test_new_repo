@@ -19,7 +19,7 @@ jobs:
     steps:
       # Check out the PR head commit (not the merge commit) so coverage line
       # numbers map correctly to the diff.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
