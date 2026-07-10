@@ -1,0 +1,20 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+*.class
+*.jar
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.o
+*.obj
+
+# Code coverage demo artifacts
+.coverage
+coverage.xml
+.pytest_cache/
+__pycache__/
